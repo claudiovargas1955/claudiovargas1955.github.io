@@ -257,32 +257,31 @@ layout: master
     </div>
   </div>
 </div>
-
 <script type="text/javascript">
-  function changeDayForecast()
+  função alterarPrevisãoDoDia()
   {
     var elmVisible = 0;
     $(".top-weather").each(function(){
-      if ($(this).is(':visible'))
+      se ($(isto).is(':visível'))
         elmVisible = $(this).data("position");
     });
 
-    elmVisible++;
-    if (elmVisible == 0 || elmVisible == 5)
+    elmVisível++;
+    se (elmVisible == 0 || elmVisible == 5)
       elmVisible = 0;
 
     $(".top-weather").hide();
 
     $(".top-weather").each(function(){
-      if ($(this).data("position") == elmVisible)
+      se ($(this).data("position") == elmVisible
         $(this).show();
     });
   }
 
-  function weatherForecastInit()
+  função weatherForecastInit()
   {
     $(".top-weather").hide();
-    changeDayForecast();
+    alterarPrevisãoDoDia();
     setInterval(changeDayForecast, 5000);
   }
 
@@ -290,6 +289,7 @@ layout: master
     weatherForecastInit();
   })
 </script>
+
 
   
 
